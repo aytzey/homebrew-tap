@@ -4,26 +4,26 @@
 class Showagent < Formula
   desc "Browse, resume, branch, and convert local AI coding sessions in one TUI"
   homepage "https://github.com/aytzey/showagent"
-  version "0.17.0"
+  version "0.18.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/aytzey/showagent/releases/download/v0.17.0/showagent_v0.17.0_darwin_arm64.tar.gz"
-      sha256 "54129077f5ca9d2344b6e6cf2e1a52216a2f588b2ab2875ce65b4896fc7e8323"
+      url "https://github.com/aytzey/showagent/releases/download/v0.18.0/showagent_v0.18.0_darwin_arm64.tar.gz"
+      sha256 "f3e277421c62f13a961131184a4e2e8f2dc800109eb3186395992b125256b5ff"
     else
-      url "https://github.com/aytzey/showagent/releases/download/v0.17.0/showagent_v0.17.0_darwin_amd64.tar.gz"
-      sha256 "5c3dec06e4d4e1aebf1be3a77ad5538e4aed2709d20f6d1c1584abae7e5def97"
+      url "https://github.com/aytzey/showagent/releases/download/v0.18.0/showagent_v0.18.0_darwin_amd64.tar.gz"
+      sha256 "ff901d133ae2ba3ff2ffc5a280bdfd835ca46c4aab9ea5c7dc2badb43034b8a7"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/aytzey/showagent/releases/download/v0.17.0/showagent_v0.17.0_linux_arm64.tar.gz"
-      sha256 "991868b9c294bb4b77328de1618295bc217b6ee5b5acf88a4205148eca1cdc73"
+      url "https://github.com/aytzey/showagent/releases/download/v0.18.0/showagent_v0.18.0_linux_arm64.tar.gz"
+      sha256 "37950af46330bd258e80ba67080c6961c6a6d751926d00cc88de0fd5bf8f8496"
     else
-      url "https://github.com/aytzey/showagent/releases/download/v0.17.0/showagent_v0.17.0_linux_amd64.tar.gz"
-      sha256 "50dff2fe95c45c4d58f5f3f8c6f2dce1a63d328dfd814658cecb47255d9828e7"
+      url "https://github.com/aytzey/showagent/releases/download/v0.18.0/showagent_v0.18.0_linux_amd64.tar.gz"
+      sha256 "eb7b31f9a06add117593a8f6bede5b972eac380b6c9f025979c6a63dd2848dcf"
     end
   end
 
